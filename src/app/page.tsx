@@ -238,10 +238,10 @@ export default function Home() {
                       <td className="px-3 py-2 text-right tabular-nums">
                         <span
                           className={
-                            m.rankDiff <= 0 ? "text-green-600" : "text-orange-600"
+                            m.rankDiff <= 0 ? "text-orange-600" : "text-green-600"
                           }
                         >
-                          {m.rankDiff <= 0 ? "稳 " : "冲 "}
+                          {m.rankDiff <= 0 ? "冲 " : "稳 "}
                           {m.rankDiff > 0 ? "+" : ""}
                           {m.rankDiff.toLocaleString()}
                         </span>
